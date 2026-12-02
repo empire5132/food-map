@@ -1,0 +1,16 @@
+.env*
+!.env.example
+.pnpm-store/
+
+# Private project notes and the owner's local test collection
+/PROJECT_SPEC.md
+/site/db/seed.sql
+
+# Local secrets and SQLite exports outside the runtime directory
+.dev.vars*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
